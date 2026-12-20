@@ -58,7 +58,7 @@ Wells Fargo,,,,0,0,careers_page_missing,from cache; careers:https://www.wellsfar
 RBC Capital Markets,,,,0,0,careers_page_missing,from cache; careers:https://www.rbc.com/en/about-us/history/careers/
 Nomura,,,,0,0,careers_page_missing,from cache; careers:https://www.nomura.com/careers/
 Macquarie,,,,0,0,careers_page_missing,from cache; careers:https://www.macquarie.com/us/en/careers.html
-Oaktree Capital Management,workday,https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs,200,0,0,no_matching_roles,from cache
+Oaktree Capital Management,workday,https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs,429,0,0,blocked,from cache; fetch:HTTP 429
 Apollo Global Management,greenhouse,https://boards-api.greenhouse.io/v1/boards/apollo/jobs,200,0,0,no_matching_roles,from cache
 Ares Management,,,,0,0,careers_page_missing,from cache; fetch:HTTP 404
 Cerberus Capital Management,,,,0,0,careers_page_missing,from cache
