@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T13:29:17.652Z",
+  "generatedAt": "2026-12-22T22:44:19.532Z",
   "salaryFloor": 100000,
   "atsCache": {
     "Alvarez & Marsal": {
@@ -8,7 +8,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "AlixPartners": {
       "ats": "greenhouse",
@@ -16,7 +16,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/alixpartners/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "FTI Consulting": {
       "ats": null,
@@ -24,7 +24,7 @@
       "endpoint": null,
       "careersUrl": "https://www.fticonsulting.com/en/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Kroll": {
       "ats": null,
@@ -32,7 +32,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Teneo": {
       "ats": "greenhouse",
@@ -40,7 +40,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/teneo/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Interpath": {
       "ats": "greenhouse",
@@ -48,7 +48,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/interpath/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Ankura": {
       "ats": "workday",
@@ -59,7 +59,7 @@
       "endpoint": "https://ankura.wd5.myworkdayjobs.com/wday/cxs/ankura/Ankura/jobs",
       "careersUrl": "https://ankura.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Berkeley Research Group": {
       "ats": "workday",
@@ -70,7 +70,7 @@
       "endpoint": "https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs",
       "careersUrl": "https://www.thinkbrg.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Riveron": {
       "ats": "ashby",
@@ -78,7 +78,7 @@
       "endpoint": "https://api.ashbyhq.com/posting-api/job-board/riveron",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Portage Point Partners": {
       "ats": "lever",
@@ -86,7 +86,7 @@
       "endpoint": "https://api.lever.co/v0/postings/portagepointpartners?mode=json&limit=1",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "M3 Partners": {
       "ats": null,
@@ -94,7 +94,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Province": {
       "ats": null,
@@ -102,7 +102,7 @@
       "endpoint": null,
       "careersUrl": "https://provincefirm.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "CR3 Partners": {
       "ats": null,
@@ -110,7 +110,7 @@
       "endpoint": null,
       "careersUrl": "https://www.cr3partners.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Getzler Henrich": {
       "ats": null,
@@ -118,7 +118,7 @@
       "endpoint": null,
       "careersUrl": "https://getzlerhenrich.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Hilco Global": {
       "ats": "workday",
@@ -129,7 +129,7 @@
       "endpoint": "https://hilcoglobal.wd1.myworkdayjobs.com/wday/cxs/hilcoglobal/Hilco_Global_Careers/jobs",
       "careersUrl": "https://hilcoglobal.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Gordon Brothers": {
       "ats": null,
@@ -137,7 +137,7 @@
       "endpoint": null,
       "careersUrl": "https://www.gordonbrothers.com/about-us/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "B. Riley Financial": {
       "ats": null,
@@ -145,7 +145,7 @@
       "endpoint": null,
       "careersUrl": "https://www.brcgh.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Accordion": {
       "ats": "greenhouse",
@@ -153,7 +153,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/accordion/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "SierraConstellation Partners": {
       "ats": null,
@@ -161,7 +161,7 @@
       "endpoint": null,
       "careersUrl": "https://sierraconstellation.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Carl Marks Advisors": {
       "ats": null,
@@ -169,7 +169,7 @@
       "endpoint": null,
       "careersUrl": "https://carlmarks.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Quantuma": {
       "ats": null,
@@ -177,7 +177,7 @@
       "endpoint": null,
       "careersUrl": "http://ww1.quantuma-careers.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Azets": {
       "ats": null,
@@ -185,7 +185,7 @@
       "endpoint": null,
       "careersUrl": "https://www.azets.com/en/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Deloitte": {
       "ats": null,
@@ -193,7 +193,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "PwC": {
       "ats": null,
@@ -201,7 +201,7 @@
       "endpoint": null,
       "careersUrl": "https://www.pwc.com/us/en/careers.html",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "KPMG": {
       "ats": "lever",
@@ -209,7 +209,7 @@
       "endpoint": "https://api.lever.co/v0/postings/kpmg?mode=json&limit=1",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "EY": {
       "ats": null,
@@ -217,7 +217,7 @@
       "endpoint": null,
       "careersUrl": "https://www.ey.com/en_gl/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Grant Thornton": {
       "ats": null,
@@ -225,7 +225,7 @@
       "endpoint": null,
       "careersUrl": "https://www.grantthornton.ie/en/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "BDO": {
       "ats": null,
@@ -233,7 +233,7 @@
       "endpoint": null,
       "careersUrl": "https://bdoireland.pinpointhq.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Forvis Mazars": {
       "ats": "greenhouse",
@@ -241,7 +241,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/forvismazars/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "RSM": {
       "ats": null,
@@ -249,7 +249,7 @@
       "endpoint": null,
       "careersUrl": "https://www.rsm.global/working-for-rsm",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "PJT Partners": {
       "ats": "workday",
@@ -260,7 +260,7 @@
       "endpoint": "https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs",
       "careersUrl": "https://www.pjtpartners.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Houlihan Lokey": {
       "ats": "workday",
@@ -271,7 +271,7 @@
       "endpoint": "https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs",
       "careersUrl": "https://hl.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Lazard": {
       "ats": null,
@@ -279,7 +279,7 @@
       "endpoint": null,
       "careersUrl": "https://lazard.com/careers/jobs",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Rothschild & Co": {
       "ats": null,
@@ -287,7 +287,7 @@
       "endpoint": null,
       "careersUrl": "https://www.rothschildandco.com/en-us/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Evercore": {
       "ats": null,
@@ -295,7 +295,7 @@
       "endpoint": null,
       "careersUrl": "https://www.evercore.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Moelis & Company": {
       "ats": "workday",
@@ -306,7 +306,7 @@
       "endpoint": "https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs",
       "careersUrl": "http://www.moelis.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Perella Weinberg Partners": {
       "ats": null,
@@ -314,7 +314,7 @@
       "endpoint": null,
       "careersUrl": "https://pwpartners.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Centerview Partners": {
       "ats": null,
@@ -322,7 +322,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Guggenheim Securities": {
       "ats": null,
@@ -330,7 +330,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Jefferies": {
       "ats": null,
@@ -338,7 +338,7 @@
       "endpoint": null,
       "careersUrl": "https://www.jefferies.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Ducera Partners": {
       "ats": "greenhouse",
@@ -346,7 +346,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/ducerapartners/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Solomon Partners": {
       "ats": null,
@@ -354,7 +354,7 @@
       "endpoint": null,
       "careersUrl": "https://solomonpartners.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Stifel": {
       "ats": null,
@@ -362,7 +362,7 @@
       "endpoint": null,
       "careersUrl": "https://www.stifel.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Piper Sandler": {
       "ats": null,
@@ -370,7 +370,7 @@
       "endpoint": null,
       "careersUrl": "https://www.pipersandler.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Cantor Fitzgerald": {
       "ats": null,
@@ -378,7 +378,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "JPMorganChase": {
       "ats": null,
@@ -386,7 +386,7 @@
       "endpoint": null,
       "careersUrl": "https://www.jpmorganchase.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Goldman Sachs": {
       "ats": null,
@@ -394,7 +394,7 @@
       "endpoint": null,
       "careersUrl": "https://www.goldmansachs.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Morgan Stanley": {
       "ats": null,
@@ -402,7 +402,7 @@
       "endpoint": null,
       "careersUrl": "https://www.morganstanley.com/people",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Bank of America": {
       "ats": null,
@@ -410,7 +410,7 @@
       "endpoint": null,
       "careersUrl": "https://about.bankofamerica.com/en?cm_mmc=EBZ-EnterpriseBrand-_-vanity-_-EB01VN009J_about-_-NA",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Citi": {
       "ats": "workday",
@@ -421,7 +421,7 @@
       "endpoint": "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
       "careersUrl": "https://jobs.citi.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Barclays": {
       "ats": null,
@@ -429,7 +429,7 @@
       "endpoint": null,
       "careersUrl": "https://home.barclays/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Deutsche Bank": {
       "ats": null,
@@ -437,7 +437,7 @@
       "endpoint": null,
       "careersUrl": "https://careers.db.com/index?kid=careers.redirect-en.shortcut&language_id=1",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "UBS": {
       "ats": null,
@@ -445,7 +445,7 @@
       "endpoint": null,
       "careersUrl": "https://www.ubs.com/global/en/careers.html",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "HSBC": {
       "ats": null,
@@ -453,7 +453,7 @@
       "endpoint": null,
       "careersUrl": "https://www.hsbc.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "BNP Paribas": {
       "ats": null,
@@ -461,7 +461,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Wells Fargo": {
       "ats": null,
@@ -469,7 +469,7 @@
       "endpoint": null,
       "careersUrl": "https://www.wellsfargojobs.com/en/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "RBC Capital Markets": {
       "ats": null,
@@ -477,7 +477,7 @@
       "endpoint": null,
       "careersUrl": "https://www.rbc.com/en/about-us/history/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Nomura": {
       "ats": null,
@@ -485,7 +485,7 @@
       "endpoint": null,
       "careersUrl": "https://www.nomura.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Macquarie": {
       "ats": null,
@@ -493,7 +493,7 @@
       "endpoint": null,
       "careersUrl": "https://www.macquarie.com/us/en/careers.html",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Oaktree Capital Management": {
       "ats": "workday",
@@ -504,7 +504,7 @@
       "endpoint": "https://oaktree.wd1.myworkdayjobs.com/wday/cxs/oaktree/Oaktree/jobs",
       "careersUrl": "https://www.oaktreecapital.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Apollo Global Management": {
       "ats": "greenhouse",
@@ -512,7 +512,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/apollo/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Ares Management": {
       "ats": null,
@@ -520,7 +520,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Cerberus Capital Management": {
       "ats": null,
@@ -528,7 +528,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Fortress Investment Group": {
       "ats": "lever",
@@ -536,7 +536,7 @@
       "endpoint": "https://api.lever.co/v0/postings/fortress?mode=json&limit=1",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Centerbridge Partners": {
       "ats": null,
@@ -544,7 +544,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Silver Point Capital": {
       "ats": null,
@@ -552,7 +552,7 @@
       "endpoint": null,
       "careersUrl": "https://www.silverpointcapital.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Anchorage Capital Group": {
       "ats": null,
@@ -560,7 +560,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Knighthead Capital": {
       "ats": null,
@@ -568,7 +568,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Monarch Alternative Capital": {
       "ats": null,
@@ -576,7 +576,7 @@
       "endpoint": null,
       "careersUrl": "https://www.monarchlp.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "King Street Capital Management": {
       "ats": null,
@@ -584,7 +584,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Marathon Asset Management": {
       "ats": null,
@@ -592,7 +592,7 @@
       "endpoint": null,
       "careersUrl": "https://www.marathonfund.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "GoldenTree Asset Management": {
       "ats": null,
@@ -600,7 +600,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Bain Capital Credit": {
       "ats": null,
@@ -608,7 +608,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Blackstone": {
       "ats": "workday",
@@ -619,7 +619,7 @@
       "endpoint": "https://blackstone.wd1.myworkdayjobs.com/wday/cxs/blackstone/Blackstone_Careers/jobs",
       "careersUrl": "https://www.blackstone.com/careers/careers-blackstone/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "KKR": {
       "ats": null,
@@ -627,7 +627,7 @@
       "endpoint": null,
       "careersUrl": "https://www.kkr.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Carlyle": {
       "ats": null,
@@ -635,7 +635,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Sixth Street": {
       "ats": null,
@@ -643,7 +643,7 @@
       "endpoint": null,
       "careersUrl": "https://sixthstreet.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "HPS Investment Partners": {
       "ats": "greenhouse",
@@ -651,7 +651,7 @@
       "endpoint": "https://boards-api.greenhouse.io/v1/boards/hpsinvestmentpartners/jobs",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Davidson Kempner": {
       "ats": null,
@@ -659,7 +659,7 @@
       "endpoint": null,
       "careersUrl": "https://www.davidsonkempner.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Attestor Capital": {
       "ats": null,
@@ -667,7 +667,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "TPG Angelo Gordon": {
       "ats": null,
@@ -675,7 +675,7 @@
       "endpoint": null,
       "careersUrl": "https://www.tpg.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Diameter Capital Partners": {
       "ats": null,
@@ -683,7 +683,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Beach Point Capital": {
       "ats": null,
@@ -691,7 +691,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Lone Star Funds": {
       "ats": null,
@@ -699,7 +699,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "H.I.G. Capital": {
       "ats": null,
@@ -707,7 +707,7 @@
       "endpoint": null,
       "careersUrl": "https://hig.com/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Platinum Equity": {
       "ats": null,
@@ -715,7 +715,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Sun Capital Partners": {
       "ats": null,
@@ -723,7 +723,7 @@
       "endpoint": null,
       "careersUrl": "https://suncappart.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Atlas Holdings": {
       "ats": "ashby",
@@ -731,7 +731,7 @@
       "endpoint": "https://api.ashbyhq.com/posting-api/job-board/atlas",
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "AIB": {
       "ats": null,
@@ -739,7 +739,7 @@
       "endpoint": null,
       "careersUrl": "https://www.aib.ie/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Bank of Ireland": {
       "ats": null,
@@ -747,7 +747,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Pepper Advantage": {
       "ats": null,
@@ -755,7 +755,7 @@
       "endpoint": null,
       "careersUrl": "https://pepperadvantage.com/en-us/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Davy": {
       "ats": null,
@@ -763,7 +763,7 @@
       "endpoint": null,
       "careersUrl": "https://www.davy.ie/en-us/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Goodbody": {
       "ats": null,
@@ -771,7 +771,7 @@
       "endpoint": null,
       "careersUrl": "https://www.goodbody.ie/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Investec": {
       "ats": null,
@@ -779,7 +779,7 @@
       "endpoint": null,
       "careersUrl": null,
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "EssilorLuxottica": {
       "ats": null,
@@ -787,7 +787,7 @@
       "endpoint": null,
       "careersUrl": "https://www.essilorluxottica.com/join-us/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Flutter Entertainment": {
       "ats": null,
@@ -795,7 +795,7 @@
       "endpoint": null,
       "careersUrl": "https://flutter.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "CRH": {
       "ats": null,
@@ -803,7 +803,7 @@
       "endpoint": null,
       "careersUrl": "https://www.crh.com/careers/",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Smurfit Westrock": {
       "ats": null,
@@ -811,7 +811,7 @@
       "endpoint": null,
       "careersUrl": "https://www.smurfitwestrock.com/careers/jobs",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Kerry Group": {
       "ats": null,
@@ -819,7 +819,7 @@
       "endpoint": null,
       "careersUrl": "https://www.kerry.com/careers",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     },
     "Ryanair": {
       "ats": null,
@@ -827,7 +827,7 @@
       "endpoint": null,
       "careersUrl": "https://www.ryanair.com/us/en",
       "v": 3,
-      "checkedAt": "2026-12-22T13:29:17.654Z"
+      "checkedAt": "2026-12-22T22:44:19.533Z"
     }
   },
   "targets": {
@@ -1356,9 +1356,9 @@
     },
     "finance|associate": {
       "median": 107500,
-      "samples": 3,
+      "samples": 2,
       "low": 100811,
-      "high": 165000
+      "high": 107500
     },
     "ops_strategy|analyst": {
       "median": 150000,
@@ -1414,8 +1414,8 @@
     },
     "ops_strategy|senior_consultant": {
       "median": 160000,
-      "samples": 4,
-      "low": 109500,
+      "samples": 3,
+      "low": 156250,
       "high": 170000
     },
     "ib|consultant": {
@@ -1504,322 +1504,322 @@
       "ats": "lever",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 13367
+      "ms": 15212
     },
     {
       "company": "Varo Bank",
       "ats": "lever",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 19077
+      "ms": 10711
     },
     {
       "company": "Deel",
       "ats": "ashby",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3040
+      "ms": 3103
     },
     {
       "company": "Insight Partners",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3237
+      "ms": 3090
     },
     {
       "company": "General Catalyst",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3116
+      "ms": 3090
     },
     {
       "company": "Index Ventures",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3103
+      "ms": 3078
     },
     {
       "company": "Union Square Ventures",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3105
+      "ms": 3081
     },
     {
       "company": "FirstMark Capital",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3108
+      "ms": 3087
     },
     {
       "company": "Lerer Hippeau",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3104
+      "ms": 3082
     },
     {
       "company": "Primary Venture Partners",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3139
+      "ms": 3090
     },
     {
       "company": "RRE Ventures",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3106
+      "ms": 3087
     },
     {
       "company": "Tiger Global",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3102
+      "ms": 3093
     },
     {
       "company": "Coatue",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3099
+      "ms": 3081
     },
     {
       "company": "Thrive Capital",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3101
+      "ms": 3093
     },
     {
       "company": "Ares Management",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3103
+      "ms": 3086
     },
     {
       "company": "Blue Owl Capital",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3102
+      "ms": 3087
     },
     {
       "company": "Sixth Street",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3205
+      "ms": 3149
     },
     {
       "company": "Golub Capital",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3109
+      "ms": 3087
     },
     {
       "company": "Hamilton Lane",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3105
+      "ms": 3086
     },
     {
       "company": "StepStone Group",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3101
+      "ms": 3084
     },
     {
       "company": "Cambridge Associates",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3107
+      "ms": 3085
     },
     {
       "company": "Bridgepoint",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3111
+      "ms": 3097
     },
     {
       "company": "Perella Weinberg",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3111
+      "ms": 3090
     },
     {
       "company": "Solomon Partners",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3109
+      "ms": 3094
     },
     {
       "company": "Union Square Advisors",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3101
+      "ms": 3091
     },
     {
       "company": "Cowen",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3110
+      "ms": 3088
     },
     {
       "company": "Oppenheimer",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3109
+      "ms": 3083
     },
     {
       "company": "B. Riley",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3100
+      "ms": 3086
     },
     {
       "company": "Canaccord Genuity",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3105
+      "ms": 3117
     },
     {
       "company": "Antares Capital",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3096
+      "ms": 3080
     },
     {
       "company": "Angelo Gordon",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3103
+      "ms": 3086
     },
     {
       "company": "Marathon Asset Management",
       "ats": "greenhouse",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3109
+      "ms": 3090
     },
     {
       "company": "Sculptor Capital",
       "ats": "lever",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3269
+      "ms": 3619
     },
     {
       "company": "Corsair Capital",
       "ats": "lever",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3811
+      "ms": 3763
     },
     {
       "company": "Bain Capital Ventures",
       "ats": "ashby",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3069
+      "ms": 3087
     },
     {
       "company": "Andreessen Horowitz",
       "ats": "ashby",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3043
+      "ms": 3050
     },
     {
       "company": "Ankura",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3175
+      "ms": 3115
     },
     {
       "company": "Berkeley Research Group",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3232
+      "ms": 3126
     },
     {
       "company": "Hilco Global",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3195
+      "ms": 3171
     },
     {
       "company": "PJT Partners",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3146
+      "ms": 3191
     },
     {
       "company": "Houlihan Lokey",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3084
+      "ms": 3382
     },
     {
       "company": "Moelis & Company",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3118
+      "ms": 3184
     },
     {
       "company": "Citi",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3193
+      "ms": 3154
     },
     {
       "company": "Oaktree Capital Management",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3215
+      "ms": 3203
     },
     {
       "company": "Fortress Investment Group",
       "ats": "lever",
       "ok": false,
       "error": "HTTP 404",
-      "ms": 3502
+      "ms": 3569
     },
     {
       "company": "Blackstone",
       "ats": "workday",
       "ok": false,
       "error": "HTTP 429",
-      "ms": 3202
+      "ms": 3241
     },
     {
       "company": "Point72",
@@ -1827,47 +1827,39 @@
       "ok": true,
       "seen": 197,
       "kept": 6,
-      "ms": 362
-    },
-    {
-      "company": "Accordion",
-      "ats": "greenhouse",
-      "ok": true,
-      "seen": 51,
-      "kept": 5,
-      "ms": 58
+      "ms": 215
     },
     {
       "company": "Brex",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 283,
+      "seen": 279,
       "kept": 4,
-      "ms": 282
+      "ms": 478
     },
     {
       "company": "MongoDB",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 449,
+      "seen": 445,
       "kept": 4,
-      "ms": 449
+      "ms": 546
     },
     {
       "company": "Braze",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 378,
+      "seen": 394,
       "kept": 3,
-      "ms": 399
+      "ms": 694
     },
     {
       "company": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "seen": 181,
+      "seen": 180,
       "kept": 3,
-      "ms": 83
+      "ms": 121
     },
     {
       "company": "Lincoln International",
@@ -1875,23 +1867,31 @@
       "ok": true,
       "seen": 39,
       "kept": 3,
-      "ms": 439
+      "ms": 56
+    },
+    {
+      "company": "Accordion",
+      "ats": "greenhouse",
+      "ok": true,
+      "seen": 43,
+      "kept": 3,
+      "ms": 59
     },
     {
       "company": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 77,
+      "seen": 75,
       "kept": 2,
-      "ms": 323
+      "ms": 238
     },
     {
       "company": "Oscar Health",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 165,
+      "seen": 161,
       "kept": 2,
-      "ms": 229
+      "ms": 169
     },
     {
       "company": "Schonfeld",
@@ -1899,7 +1899,7 @@
       "ok": true,
       "seen": 63,
       "kept": 2,
-      "ms": 63
+      "ms": 157
     },
     {
       "company": "Jane Street",
@@ -1907,23 +1907,23 @@
       "ok": true,
       "seen": 214,
       "kept": 2,
-      "ms": 91
+      "ms": 89
     },
     {
       "company": "Portage Point Partners",
       "ats": "lever",
       "ok": true,
-      "seen": 51,
+      "seen": 52,
       "kept": 2,
-      "ms": 362
+      "ms": 263
     },
     {
       "company": "Betterment",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 17,
+      "seen": 16,
       "kept": 1,
-      "ms": 141
+      "ms": 120
     },
     {
       "company": "Affirm",
@@ -1931,15 +1931,15 @@
       "ok": true,
       "seen": 211,
       "kept": 1,
-      "ms": 388
+      "ms": 350
     },
     {
       "company": "Clear Street",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 30,
+      "seen": 28,
       "kept": 1,
-      "ms": 264
+      "ms": 139
     },
     {
       "company": "iCapital",
@@ -1947,31 +1947,31 @@
       "ok": true,
       "seen": 215,
       "kept": 1,
-      "ms": 224
+      "ms": 327
     },
     {
       "company": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 216,
+      "seen": 218,
       "kept": 1,
-      "ms": 270
+      "ms": 361
     },
     {
       "company": "Vestwell",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 34,
+      "seen": 31,
       "kept": 1,
-      "ms": 81
+      "ms": 134
     },
     {
       "company": "Datadog",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 395,
+      "seen": 392,
       "kept": 1,
-      "ms": 260
+      "ms": 435
     },
     {
       "company": "Squarespace",
@@ -1979,23 +1979,23 @@
       "ok": true,
       "seen": 27,
       "kept": 1,
-      "ms": 113
+      "ms": 144
     },
     {
       "company": "Attentive",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 35,
+      "seen": 36,
       "kept": 1,
-      "ms": 67
+      "ms": 64
     },
     {
       "company": "Movable Ink",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 17,
+      "seen": 19,
       "kept": 1,
-      "ms": 53
+      "ms": 39
     },
     {
       "company": "Justworks",
@@ -2003,7 +2003,7 @@
       "ok": true,
       "seen": 90,
       "kept": 1,
-      "ms": 180
+      "ms": 332
     },
     {
       "company": "Teneo",
@@ -2011,39 +2011,39 @@
       "ok": true,
       "seen": 52,
       "kept": 1,
-      "ms": 71
+      "ms": 75
     },
     {
       "company": "Carta",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 63,
+      "seen": 62,
       "kept": 0,
-      "ms": 282
+      "ms": 177
     },
     {
       "company": "Alloy",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 29,
+      "seen": 28,
       "kept": 0,
-      "ms": 119
+      "ms": 82
     },
     {
       "company": "SoFi",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 71,
+      "seen": 72,
       "kept": 0,
-      "ms": 157
+      "ms": 117
     },
     {
       "company": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 218,
+      "seen": 221,
       "kept": 0,
-      "ms": 297
+      "ms": 376
     },
     {
       "company": "Gemini",
@@ -2051,15 +2051,15 @@
       "ok": true,
       "seen": 5,
       "kept": 0,
-      "ms": 76
+      "ms": 64
     },
     {
       "company": "Fireblocks",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 37,
+      "seen": 38,
       "kept": 0,
-      "ms": 82
+      "ms": 132
     },
     {
       "company": "Ethic",
@@ -2067,7 +2067,7 @@
       "ok": true,
       "seen": 2,
       "kept": 0,
-      "ms": 46
+      "ms": 50
     },
     {
       "company": "Peloton",
@@ -2075,7 +2075,7 @@
       "ok": true,
       "seen": 54,
       "kept": 0,
-      "ms": 203
+      "ms": 152
     },
     {
       "company": "SeatGeek",
@@ -2083,7 +2083,7 @@
       "ok": true,
       "seen": 34,
       "kept": 0,
-      "ms": 143
+      "ms": 60
     },
     {
       "company": "Yext",
@@ -2091,7 +2091,7 @@
       "ok": true,
       "seen": 27,
       "kept": 0,
-      "ms": 73
+      "ms": 59
     },
     {
       "company": "Bombas",
@@ -2099,23 +2099,23 @@
       "ok": true,
       "seen": 7,
       "kept": 0,
-      "ms": 107
+      "ms": 133
     },
     {
       "company": "Dataiku",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 34,
+      "seen": 32,
       "kept": 0,
-      "ms": 104
+      "ms": 135
     },
     {
       "company": "Celonis",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 249,
+      "seen": 251,
       "kept": 0,
-      "ms": 384
+      "ms": 303
     },
     {
       "company": "Flatiron Health",
@@ -2123,7 +2123,7 @@
       "ok": true,
       "seen": 38,
       "kept": 0,
-      "ms": 66
+      "ms": 137
     },
     {
       "company": "Fundrise",
@@ -2131,7 +2131,7 @@
       "ok": true,
       "seen": 1,
       "kept": 0,
-      "ms": 435
+      "ms": 914
     },
     {
       "company": "Mercury",
@@ -2139,15 +2139,15 @@
       "ok": true,
       "seen": 0,
       "kept": 0,
-      "ms": 37
+      "ms": 297
     },
     {
       "company": "Vanta",
       "ats": "ashby",
       "ok": true,
-      "seen": 39,
+      "seen": 38,
       "kept": 0,
-      "ms": 213
+      "ms": 202
     },
     {
       "company": "OpenAI",
@@ -2155,7 +2155,7 @@
       "ok": true,
       "seen": 893,
       "kept": 0,
-      "ms": 522
+      "ms": 395
     },
     {
       "company": "Visa",
@@ -2163,7 +2163,7 @@
       "ok": true,
       "seen": 0,
       "kept": 0,
-      "ms": 253
+      "ms": 261
     },
     {
       "company": "Publicis Groupe",
@@ -2171,7 +2171,7 @@
       "ok": true,
       "seen": 0,
       "kept": 0,
-      "ms": 171
+      "ms": 173
     },
     {
       "company": "WPP",
@@ -2179,7 +2179,7 @@
       "ok": true,
       "seen": 0,
       "kept": 0,
-      "ms": 174
+      "ms": 150
     },
     {
       "company": "Bessemer Venture Partners",
@@ -2187,7 +2187,7 @@
       "ok": true,
       "seen": 1,
       "kept": 0,
-      "ms": 42
+      "ms": 32
     },
     {
       "company": "Battery Ventures",
@@ -2195,7 +2195,7 @@
       "ok": true,
       "seen": 1,
       "kept": 0,
-      "ms": 41
+      "ms": 35
     },
     {
       "company": "Greycroft",
@@ -2203,15 +2203,15 @@
       "ok": true,
       "seen": 1,
       "kept": 0,
-      "ms": 40
+      "ms": 27
     },
     {
       "company": "Man Group",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 54,
+      "seen": 55,
       "kept": 0,
-      "ms": 73
+      "ms": 111
     },
     {
       "company": "AlixPartners",
@@ -2219,23 +2219,23 @@
       "ok": true,
       "seen": 150,
       "kept": 0,
-      "ms": 126
+      "ms": 117
     },
     {
       "company": "Interpath",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 27,
+      "seen": 29,
       "kept": 0,
-      "ms": 64
+      "ms": 58
     },
     {
       "company": "Riveron",
       "ats": "ashby",
       "ok": true,
-      "seen": 62,
+      "seen": 61,
       "kept": 0,
-      "ms": 36
+      "ms": 60
     },
     {
       "company": "KPMG",
@@ -2243,7 +2243,7 @@
       "ok": true,
       "seen": 0,
       "kept": 0,
-      "ms": 1008
+      "ms": 90
     },
     {
       "company": "Forvis Mazars",
@@ -2251,7 +2251,7 @@
       "ok": true,
       "seen": 81,
       "kept": 0,
-      "ms": 69
+      "ms": 111
     },
     {
       "company": "Ducera Partners",
@@ -2259,7 +2259,7 @@
       "ok": true,
       "seen": 3,
       "kept": 0,
-      "ms": 39
+      "ms": 33
     },
     {
       "company": "Apollo Global Management",
@@ -2267,15 +2267,15 @@
       "ok": true,
       "seen": 0,
       "kept": 0,
-      "ms": 36
+      "ms": 28
     },
     {
       "company": "HPS Investment Partners",
       "ats": "greenhouse",
       "ok": true,
-      "seen": 1,
+      "seen": 0,
       "kept": 0,
-      "ms": 37
+      "ms": 29
     },
     {
       "company": "Atlas Holdings",
@@ -2283,7 +2283,7 @@
       "ok": true,
       "seen": 9,
       "kept": 0,
-      "ms": 16
+      "ms": 23
     }
   ],
   "jobs": [
@@ -2309,7 +2309,7 @@
       "applyBy": "2027-01-11T22:37:07.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-22T00:03:28.815Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2334,7 +2334,7 @@
       "applyBy": "2027-01-11T21:56:24.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-22T00:03:28.815Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2366,7 +2366,7 @@
       "applyBy": "2027-01-08T22:33:48.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-19T03:52:46.254Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2391,7 +2391,7 @@
       "applyBy": "2027-01-06T21:24:15.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-16T23:45:08.741Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2423,7 +2423,7 @@
       "applyBy": "2027-01-06T20:13:40.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-16T23:45:08.741Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2455,7 +2455,7 @@
       "applyBy": "2027-01-05T19:07:03.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-16T01:54:19.448Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2487,7 +2487,7 @@
       "applyBy": "2027-01-01T18:47:10.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-12T05:06:24.891Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2512,7 +2512,7 @@
       "applyBy": "2026-12-29T15:58:25.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-08T17:39:47.586Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2537,7 +2537,7 @@
       "applyBy": "2026-12-28T17:57:00.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-08T01:15:21.390Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     },
     {
@@ -2562,7 +2562,7 @@
       "applyBy": "2026-12-23T22:29:48.000Z",
       "deadlineSource": "estimated",
       "firstSeen": "2026-12-03T06:14:15.898Z",
-      "lastSeen": "2026-12-22T13:29:17.652Z",
+      "lastSeen": "2026-12-22T22:44:19.532Z",
       "active": true
     }
   ]
