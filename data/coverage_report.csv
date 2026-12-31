@@ -4,9 +4,9 @@ AlixPartners,greenhouse,https://boards-api.greenhouse.io/v1/boards/alixpartners/
 FTI Consulting,,,,0,0,careers_page_missing,from cache; careers:https://www.fticonsulting.com/en/careers
 Kroll,,,,0,0,careers_page_missing,from cache
 Teneo,greenhouse,https://boards-api.greenhouse.io/v1/boards/teneo/jobs,200,52,1,ok,from cache
-Interpath,greenhouse,https://boards-api.greenhouse.io/v1/boards/interpath/jobs,200,29,0,no_matching_roles,from cache
-Ankura,workday,https://ankura.wd5.myworkdayjobs.com/wday/cxs/ankura/Ankura/jobs,200,42,0,no_matching_roles,from cache
-Berkeley Research Group,workday,https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs,200,39,4,ok,from cache
+Interpath,greenhouse,https://boards-api.greenhouse.io/v1/boards/interpath/jobs,200,28,0,no_matching_roles,from cache
+Ankura,workday,https://ankura.wd5.myworkdayjobs.com/wday/cxs/ankura/Ankura/jobs,429,0,0,blocked,from cache; fetch:HTTP 429
+Berkeley Research Group,workday,https://thinkbrg.wd5.myworkdayjobs.com/wday/cxs/thinkbrg/BRG_External_Career_Site/jobs,429,0,0,blocked,from cache; fetch:HTTP 429
 Riveron,ashby,https://api.ashbyhq.com/posting-api/job-board/riveron,200,62,0,no_matching_roles,from cache
 Portage Point Partners,lever,https://api.lever.co/v0/postings/portagepointpartners?mode=json&limit=1,200,51,2,ok,from cache
 M3 Partners,,,,0,0,careers_page_missing,from cache
